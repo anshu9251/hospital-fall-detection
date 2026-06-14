@@ -1,0 +1,24 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+venv/
+.env
+
+# ML Model weights
+*.pt
+*.pth
+*.onnx
+*.weights
+
+# Video assets
+assets/
+*.mp4
+
+# Node
+node_modules/
+dist/
+
+# OS
+.DS_Store
+Thumbs.db
